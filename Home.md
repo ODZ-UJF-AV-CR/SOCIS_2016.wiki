@@ -29,11 +29,11 @@ To prepare a software basement for the network of radiation measurements using v
 
 Current database CR10 available online at http://bobr.ujf.cas.cz/~aircraft/CR10/ was prepared by a PhD student by means of SOCIS project. The database is limited to one type of device (Liulin). Our aim is to extend the database also for other types of dosemeters, including passive TLDs. Tasks for the student are therefore following:
 
-•	Web based form for upload the measured and flight-track data to the system
-•	Tools for merging dosimetry and flight-track data from all types of used devices
-•	Tools for visualisation of data measured aboard aircraft and at Lomnicky stit Neutron monitor
-•	Tool for measured data corrections and filtering
-•	Web access for public to measured data
+- Web based form for upload the measured and flight-track data to the system
+- Tools for merging dosimetry and flight-track data from all types of used devices
+- Tools for visualisation of data measured aboard aircraft and at Lomnicky stit Neutron monitor
+- Tool for measured data corrections and filtering
+- Web access for public to measured data
 
 ### Requirements
 - Scripting languages
