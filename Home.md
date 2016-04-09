@@ -48,6 +48,7 @@ Current database CR10 available online at http://bobr.ujf.cas.cz/~aircraft/CR10/
 
 A public database will be developed and filled with measurements of cosmic rays from all contributed institutes.
 
+![Flights data](https://github.com/ODZ-UJF-AV-CR/SOCIS_2016/blob/master/all_flights.png)
 
 ### References
 
