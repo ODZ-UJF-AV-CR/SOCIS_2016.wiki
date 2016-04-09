@@ -59,5 +59,7 @@ Measurement of dose equivalent distribution on-board commercial jet aircraft, J.
 Publicly available database of measurements with the silicon spectrometer Liulin on board aircraft, O. Ploc, I. Ambrožová, J. Kubančák, I. Kovář, T.P. Dachev, Rad. Meas. 58 (2013) 107-112.
 
 
+***
+
 
 For further information please do not hesitate and contact the project coordinator Ondřej Ploc (ploc@ujf.cas.cz).
