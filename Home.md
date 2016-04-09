@@ -2,6 +2,8 @@
 [Department of Radiation Dosimetry of the Nuclear Physics Institute of the Czech Academy of Sciences](http://www.odz.ujf.cas.cz/)
 ![SOCIS 2015](https://github.com/ODZ-UJF-AV-CR/SOCIS_2015/blob/master/socisLOGO.png)
 
+***
+
 ## EDNA
 _European Dosimetry Network aboard Aircraft_
 
