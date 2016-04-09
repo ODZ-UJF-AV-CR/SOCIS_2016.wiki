@@ -11,9 +11,6 @@ _European Dosimetry Network aboard Aircraft_
 
 ## Introduction
 
-
-[Aircraft measurements web](http://hroch.ujf.cas.cz/~aircraft/ltm.html). 
-
 Cosmic rays (CR) continuously impinging on the Earth atmosphere. By their detection, we can study the outer Space as well as we can contribute to the protection of aircraft and spacecraft crews. Unlimited exposure of aircrew to cosmic radiation can cause them serious health problems and for astronauts, radiation doses during Solar particle events can be even lethal. Routinely, the radiation doses of aircraft crew are estimated using computer codes because the galactic cosmic rays – the main source of their exposure – come to the atmosphere with predictable variations. However, unpredictable radiation events like rare extreme solar events and atmospheric thunderstorm discharges (some lightning are also radiation sources) can rapidly increase the radiation doses.
 
 Cosmic radiation is continuously monitored by on-ground system of neutron monitors spread around the world. However, the intensity, composition and energies of secondary particles produced by nuclear interactions of primary radiation (mostly protons) with atoms of air change with altitude. Increasing number of aircraft gives us a great chance to develop network of radiation measurements by installing radiation detectors aboard. 
