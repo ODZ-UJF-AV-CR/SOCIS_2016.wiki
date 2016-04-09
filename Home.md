@@ -51,8 +51,13 @@ A public database will be developed and filled with measurements of cosmic rays 
 ### References
 
 Spectrometry of linear energy transfer and dosimetry measurements on board space- and aircrafts, F. Spurný, O. Ploc, I. Jadrníčková, Phys. Part. Nuclei Letters 6(1) (2009) 70-77.
+
 Routine individual monitoring of aircraft crew exposure; Czech experience and results 1998-2008, A. Malušek, O. Ploc, I. Kovář, K. Brabcová, F. Spurný, Rad. Prot. Dos. 144(1-4) (2011) 519-522.
+
 Measurement of dose equivalent distribution on-board commercial jet aircraft, J. Kubančák, I. Ambrožová, O. Ploc, K. Pachnerová Brabcová, V. Štěpán, Y. Uchihori, Rad. Prot. Dos. (2013).
+
 Publicly available database of measurements with the silicon spectrometer Liulin on board aircraft, O. Ploc, I. Ambrožová, J. Kubančák, I. Kovář, T.P. Dachev, Rad. Meas. 58 (2013) 107-112.
+
+
 
 For further information please do not hesitate and contact the project coordinator Ondřej Ploc (ploc@ujf.cas.cz).
