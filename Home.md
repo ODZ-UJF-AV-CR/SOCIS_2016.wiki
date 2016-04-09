@@ -5,7 +5,7 @@
 ***
 
 ## EDNA
-_European Dosimetry Network aboard Aircraft_
+_**E**uropean **D**osimetry **N**etwork aboard **A**ircraft_
 
 ![The Space](http://cesky.odz.ujf.cas.cz/home/zachranci-ztraceneho-detektoru/f001380.jpg?attredirects=0)
 
