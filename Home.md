@@ -40,7 +40,6 @@ Current database CR10 available online at http://bobr.ujf.cas.cz/~aircraft/CR10/
 - Scripting languages
 - Data parsing
 - HTML plus web programming
-- Serial data Protocols
 - Measurement evaluation methods
 - Analytical thinking
 
